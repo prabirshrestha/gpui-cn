@@ -2385,7 +2385,7 @@ dependencies = [
 
 [[package]]
 name = "ghostty-vt"
-version = "0.9.0+ghostty-vt.1.0.1"
+version = "0.10.0+ghostty-vt.1.1.0"
 dependencies = [
  "bitflags 2.13.2",
  "crossterm",
@@ -2400,7 +2400,7 @@ dependencies = [
 
 [[package]]
 name = "ghostty-vt-sys"
-version = "0.9.0+ghostty-vt.1.0.1"
+version = "0.10.0+ghostty-vt.1.1.0"
 dependencies = [
  "bindgen",
  "flate2",
