@@ -39,7 +39,7 @@ that this repository does not name. The workspace has four crates:
   overrides, and its tests hold the precedence. `crates/ghostty-vt` is
   the safe API on it. They have no GPUI in them. Their SemVer core
   normally follows gpui-cn, and their build metadata records the release,
-  such as `+ghostty-vt.1.0.1`. An
+  such as `+ghostty-vt.1.1.0`. An
   intentional independent engine bump may diverge and sets
   `workspace.metadata.ghostty.version-mode` to `independent`. One `v*`
   release tag publishes the workspace in dependency order and skips versions
